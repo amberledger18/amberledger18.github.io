@@ -1,0 +1,797 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>赵婶的桃花源_乡村田园民宿_桃花源生态农场体验</title>
+<meta name="description" content="赵婶的桃花源是一处藏在山间的田园民宿与生态农场，提供桃花季赏花、采摘体验、乡野美食与亲子自然课堂，让城市人重拾慢生活。">
+<meta name="keywords" content="赵婶的桃花源,乡村田园民宿,桃花源生态农场,赏花采摘,乡野慢生活">
+<meta name="author" content="赵婶的桃花源">
+<meta name="theme-color" content="#2f6f5e">
+<link rel="canonical" href="https://www.zhaoshentaohuayuan.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TouristAttraction",
+  "name": "赵婶的桃花源",
+  "description": "藏在山间的田园民宿与生态农场，提供桃花季赏花、采摘体验、乡野美食与亲子自然课堂。",
+  "url": "https://www.zhaoshentaohuayuan.com/",
+  "image": "https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1200&q=80",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "浙江省",
+    "addressLocality": "临安市",
+    "streetAddress": "青桃坞村 18 号"
+  },
+  "openingHours": "Mo-Su 08:00-20:00",
+  "telephone": "+86-571-8888-6666"
+}
+</script>
+<style>
+  :root{
+    --green-900:#1f4d40;
+    --green-700:#2f6f5e;
+    --green-500:#4f9a83;
+    --green-100:#e3f0ea;
+    --peach-500:#e8806b;
+    --peach-300:#f3b4a5;
+    --peach-100:#fbe9e4;
+    --sand-50:#f8f7f2;
+    --ink:#25322e;
+    --ink-soft:#4e5f59;
+    --line:#d7e2dc;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(31,77,64,.10);
+    --shadow-hover:0 18px 44px rgba(31,77,64,.18);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--sand-50);
+    line-height:1.75;
+    font-size:clamp(15px,.4vw + 14px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--green-700);text-decoration:none;transition:color .25s;}
+  a:hover,a:focus-visible{color:var(--peach-500);}
+  h1,h2,h3{line-height:1.3;color:var(--green-900);margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,3.4vw,2.7rem);letter-spacing:.02em;}
+  h2{font-size:clamp(1.4rem,2.4vw,2rem);}
+  h3{font-size:clamp(1.1rem,1.6vw,1.3rem);}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .wrap{width:min(1160px,92vw);margin-inline:auto;}
+  .section{padding:clamp(48px,7vw,92px) 0;}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--peach-500);
+    background:var(--peach-100);padding:.3em .9em;border-radius:999px;margin-bottom:.9em;font-weight:600;
+  }
+  .lead{font-size:1.05em;max-width:62ch;}
+
+  /* 头部导航 */
+  header.site-header{
+    position:sticky;top:0;z-index:50;background:rgba(248,247,242,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;
+    color:var(--green-900);letter-spacing:.04em;white-space:nowrap;
+  }
+  .logo-mark{
+    width:36px;height:36px;border-radius:50%;flex:none;
+    background:radial-gradient(circle at 32% 30%,var(--peach-300),var(--peach-500) 62%,var(--green-700));
+    box-shadow:0 4px 12px rgba(232,128,107,.4);
+  }
+  .nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+  .nav-links a{
+    display:block;padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink);
+    font-weight:500;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{background:var(--green-100);color:var(--green-900);}
+  .nav-actions{display:flex;align-items:center;gap:.5rem;}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.4em;cursor:pointer;
+    border:1px solid transparent;border-radius:999px;padding:.6em 1.3em;font-size:.95rem;
+    font-family:inherit;font-weight:600;transition:transform .2s,box-shadow .25s,background .25s,color .25s;
+  }
+  .btn-primary{background:var(--green-700);color:#fff;box-shadow:0 6px 18px rgba(47,111,94,.28);}
+  .btn-primary:hover,.btn-primary:focus-visible{background:var(--green-900);color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--green-900);border-color:var(--line);}
+  .btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--green-500);color:var(--green-700);background:var(--green-100);}
+  .btn:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--peach-500);outline-offset:2px;}
+  .nav-toggle{
+    display:none;background:transparent;border:1px solid var(--line);border-radius:10px;
+    width:44px;height:40px;cursor:pointer;align-items:center;justify-content:center;
+  }
+  .nav-toggle span{display:block;width:20px;height:2px;background:var(--green-900);position:relative;}
+  .nav-toggle span::before,.nav-toggle span::after{
+    content:"";position:absolute;left:0;width:20px;height:2px;background:var(--green-900);transition:transform .25s;
+  }
+  .nav-toggle span::before{top:-6px;}
+  .nav-toggle span::after{top:6px;}
+
+  /* 首屏 */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,rgba(31,77,64,.86),rgba(31,77,64,.35)),
+      url("https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  }
+  .hero-inner{padding:clamp(72px,12vw,140px) 0;max-width:720px;}
+  .hero h1{color:#fff;}
+  .hero p{color:rgba(255,255,255,.9);font-size:1.08em;}
+  .hero-tags{display:flex;gap:.6rem;flex-wrap:wrap;margin:1.4rem 0;}
+  .hero-tags span{
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+    padding:.35em .9em;border-radius:999px;font-size:.85rem;letter-spacing:.04em;
+  }
+  .hero-cta{display:flex;gap:.8rem;flex-wrap:wrap;}
+  .hero .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+  .hero .btn-ghost:hover,.hero .btn-ghost:focus-visible{background:#fff;color:var(--green-900);}
+
+  /* 数据条 */
+  .stats{background:var(--green-900);color:#fff;}
+  .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.8rem 0;text-align:center;}
+  .stats-grid strong{display:block;font-size:clamp(1.4rem,2.4vw,2rem);color:#fff;}
+  .stats-grid span{font-size:.85rem;color:rgba(255,255,255,.78);letter-spacing:.06em;}
+
+  /* 通用网格 */
+  .grid{display:grid;gap:clamp(16px,2.2vw,28px);}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .grid-4{grid-template-columns:repeat(4,1fr);}
+
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s,border-color .3s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:var(--green-500);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;flex:1;}
+  .card-body h3{margin-bottom:.4em;}
+  .card-tag{
+    align-self:flex-start;font-size:.75rem;letter-spacing:.08em;color:var(--green-700);
+    background:var(--green-100);border-radius:999px;padding:.25em .8em;margin-bottom:.7em;font-weight:600;
+  }
+  .card-body p{font-size:.94rem;margin-bottom:1rem;}
+  .card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.85rem;color:var(--ink-soft);}
+
+  /* 关于 */
+  .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,56px);align-items:center;}
+  .about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+  .about-img img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s;}
+  .about-img:hover img{transform:scale(1.04);}
+  .list-check{list-style:none;padding:0;margin:1rem 0 0;}
+  .list-check li{position:relative;padding-left:1.8em;margin-bottom:.6em;color:var(--ink-soft);}
+  .list-check li::before{
+    content:"";position:absolute;left:0;top:.5em;width:.8em;height:.45em;
+    border-left:2.5px solid var(--peach-500);border-bottom:2.5px solid var(--peach-500);
+    transform:rotate(-45deg);
+  }
+
+  /* 体验筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;}
+  .chip{
+    cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink);
+    border-radius:999px;padding:.45em 1.1em;font-size:.9rem;font-family:inherit;font-weight:500;
+    transition:background .25s,color .25s,border-color .25s,transform .2s;
+  }
+  .chip:hover{border-color:var(--green-500);transform:translateY(-1px);}
+  .chip.active,.chip[aria-pressed="true"]{background:var(--green-700);color:#fff;border-color:var(--green-700);}
+  .no-result{display:none;padding:1.2rem;background:var(--peach-100);border-radius:12px;color:var(--green-900);font-weight:600;}
+
+  /* 时令 */
+  .season{background:var(--green-100);}
+  .season-list{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+  .season-item{
+    background:#fff;border-radius:var(--radius);padding:1.4rem 1.2rem;border:1px solid transparent;
+    transition:border-color .25s,transform .25s;text-align:left;
+  }
+  .season-item:hover{border-color:var(--peach-500);transform:translateY(-4px);}
+  .season-item .num{
+    font-size:.8rem;font-weight:700;letter-spacing:.12em;color:var(--peach-500);
+  }
+  .season-item h3{margin:.4em 0 .3em;}
+  .season-item p{font-size:.9rem;margin:0;}
+
+  /* 声音 */
+  .voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .voice{
+    background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.5rem 1.4rem;
+    box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s;
+  }
+  .voice:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+  .voice-quote{font-size:1rem;color:var(--ink);flex:1;}
+  .voice-who{display:flex;align-items:center;gap:.7rem;margin-top:1rem;font-size:.88rem;color:var(--ink-soft);}
+  .avatar{
+    width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;
+    background:var(--peach-300);color:#4a241b;font-weight:700;
+  }
+  .voice-actions{display:flex;gap:.6rem;margin-top:.9rem;border-top:1px dashed var(--line);padding-top:.8rem;}
+  .icon-btn{
+    cursor:pointer;border:none;background:transparent;font-family:inherit;font-size:.88rem;
+    color:var(--ink-soft);display:inline-flex;align-items:center;gap:.35em;padding:.3em .5em;border-radius:8px;
+    transition:background .2s,color .2s,transform .15s;
+  }
+  .icon-btn:hover{background:var(--green-100);color:var(--green-900);transform:translateY(-1px);}
+  .icon-btn[data-liked="true"]{color:var(--peach-500);font-weight:700;}
+  .icon-btn[data-saved="true"]{color:var(--green-700);font-weight:700;}
+
+  /* FAQ */
+  .faq{max-width:880px;margin-inline:auto;}
+  .faq details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;
+    padding:0 1.2rem;transition:border-color .25s,box-shadow .25s;
+  }
+  .faq details[open]{border-color:var(--green-500);box-shadow:var(--shadow);}
+  .faq summary{
+    cursor:pointer;list-style:none;padding:1.1rem 2rem 1.1rem 0;font-weight:600;color:var(--green-900);
+    position:relative;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{
+    content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+    font-size:1.3rem;color:var(--peach-500);font-weight:400;transition:transform .25s;
+  }
+  .faq details[open] summary::after{content:"−";}
+  .faq details p{padding-bottom:1rem;margin:0;font-size:.94rem;}
+
+  /* CTA / 订阅 */
+  .cta{
+    background:linear-gradient(120deg,var(--green-900),var(--green-700));
+    color:#fff;border-radius:var(--radius);padding:clamp(28px,5vw,56px);
+    display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:rgba(255,255,255,.86);}
+  .form-row{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .form-row input{
+    flex:1;min-width:190px;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+    background:rgba(255,255,255,.12);color:#fff;padding:.75em 1.2em;font-family:inherit;font-size:.95rem;
+  }
+  .form-row input::placeholder{color:rgba(255,255,255,.65);}
+  .form-row .btn-primary{background:var(--peach-500);box-shadow:0 6px 18px rgba(232,128,107,.35);}
+  .form-row .btn-primary:hover{background:#d96a54;color:#fff;}
+  .form-msg{font-size:.88rem;color:#ffe2da;margin-top:.6rem;min-height:1.2em;}
+
+  /* 页脚 */
+  footer.site-footer{background:#173c32;color:rgba(255,255,255,.72);padding:3rem 0 1.5rem;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+  footer ul{list-style:none;padding:0;margin:0;}
+  footer li{margin-bottom:.5rem;font-size:.9rem;}
+  footer a{color:rgba(255,255,255,.72);}
+  footer a:hover,footer a:focus-visible{color:var(--peach-300);}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.2rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+  }
+
+  /* 回到顶部 + toast */
+  #toTop{
+    position:fixed;right:20px;bottom:22px;z-index:60;width:46px;height:46px;border-radius:50%;
+    border:none;background:var(--green-700);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 22px rgba(31,77,64,.35);opacity:0;visibility:hidden;
+    transition:opacity .3s,visibility .3s,transform .3s,background .25s;
+  }
+  #toTop.show{opacity:1;visibility:visible;}
+  #toTop:hover{background:var(--peach-500);transform:translateY(-3px);}
+  #toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);z-index:80;
+    background:var(--green-900);color:#fff;padding:.7em 1.4em;border-radius:999px;
+    font-size:.9rem;box-shadow:0 10px 28px rgba(0,0,0,.25);opacity:0;visibility:hidden;
+    transition:opacity .3s,transform .3s,visibility .3s;pointer-events:none;max-width:88vw;text-align:center;
+  }
+  #toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .grid-4{grid-template-columns:repeat(2,1fr);}
+    .season-list{grid-template-columns:repeat(2,1fr);}
+    .about-grid{grid-template-columns:1fr;}
+    .voice-grid{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .cta{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:flex;}
+    .nav-links{
+      position:absolute;left:0;right:0;top:100%;background:var(--sand-50);
+      flex-direction:column;padding:.6rem 6vw 1.1rem;border-bottom:1px solid var(--line);
+      display:none;box-shadow:0 16px 30px rgba(31,77,64,.12);
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:.7rem .6rem;border-radius:10px;}
+    .nav-actions .btn-ghost{display:none;}
+    .grid-3,.grid-2,.grid-4,.voice-grid,.season-list{grid-template-columns:1fr;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+    .footer-grid{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="赵婶的桃花源首页">
+      <span class="logo-mark" aria-hidden="true"></span>赵婶的桃花源
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">关于桃花源</a></li>
+        <li><a href="#experiences">田园体验</a></li>
+        <li><a href="#season">时令风物</a></li>
+        <li><a href="#voices">住客声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约到访</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#contact">来住一晚</a>
+      <button class="btn btn-primary" type="button" id="shareBtn">分享给朋友</button>
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff;">山间田园 · 慢生活</span>
+      <h1>赵婶的桃花源，藏在青山里的田园慢时光</h1>
+      <p>沿着青桃坞的碎石小路走进去，春天是满坡桃花，夏天有溪水与蝉鸣，秋天晒场上是新收的脆桃。赵婶的桃花源不追赶热闹，只把一日三餐、一院花草、一片果园，慢慢讲给你听。</p>
+      <div class="hero-tags">
+        <span>桃花季赏花</span>
+        <span>果园采摘</span>
+        <span>柴火乡野饭</span>
+        <span>亲子自然课堂</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#experiences">看看能玩什么</a>
+        <a class="btn btn-ghost" href="#about">先读读桃花源的故事</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="桃花源数据概览">
+    <div class="wrap stats-grid">
+      <div><strong>680 亩</strong><span>山林与果园面积</span></div>
+      <div><strong>12 间</strong><span>院落式客房</span></div>
+      <div><strong>26 种</strong><span>四季时令作物</span></div>
+      <div><strong>9 年</strong><span>生态种植坚持</span></div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <span class="eyebrow">关于桃花源</span>
+        <h2>赵婶守了半辈子的山坡，如今成了大家的桃花源</h2>
+        <p>二十多年前，赵婶在青桃坞的山坡上种下第一片桃林。那时候她只是想给家里人留一片能结果的树。后来路修通了，来山里看花的人多了，她便把老屋收拾出来，摆上木桌、土灶和几张竹椅，慢慢有了今天赵婶的桃花源。</p>
+        <p>我们不追求把院子做成精致的样板间。墙角的水缸、晒场上的竹匾、厨房里冒热气的柴火灶，都按山里的节奏来。你可以什么都不做，只坐在廊檐下听风；也可以跟着赵婶去地里认菜、摘果、学做一坛桃脯。</p>
+        <ul class="list-check">
+          <li>原住民长辈带路，讲得出每棵树、每块田的来历</li>
+          <li>生态种植，不使用高残留农药，蔬果现摘现做</li>
+          <li>院落式客房，推窗是山、抬头是云</li>
+          <li>每天不超过 30 位住客，保持山里应有的安静</li>
+        </ul>
+      </div>
+      <figure class="about-img">
+        <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1000&q=80" alt="赵婶的桃花源山间果园与青瓦院落风光" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 田园体验 -->
+  <section class="section" id="experiences" style="background:#fff;">
+    <div class="wrap">
+      <span class="eyebrow">田园体验</span>
+      <h2>在赵婶的桃花源，一天可以这样过</h2>
+      <p class="lead">春天看花、夏天溯溪、秋天采摘、冬天围炉，四季各有各的忙。下面这些体验都可以提前预约，也可以到了现场再看当天的心气决定。</p>
+
+      <div class="filter-bar" role="group" aria-label="按类型筛选体验">
+        <button class="chip active" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="花园" aria-pressed="false">花园</button>
+        <button class="chip" type="button" data-filter="农事" aria-pressed="false">农事</button>
+        <button class="chip" type="button" data-filter="食趣" aria-pressed="false">食趣</button>
+        <button class="chip" type="button" data-filter="亲子" aria-pressed="false">亲子</button>
+      </div>
+
+      <div class="grid grid-3" id="expGrid">
+        <article class="card" data-cat="花园">
+          <img src="https://images.unsplash.com/photo-1522090364620-4c7f8a0f7a34?auto=format&fit=crop&w=800&q=80" alt="桃花源春季桃花坡上盛开的粉色桃花" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">花园 · 3—4 月</span>
+            <h3>桃花坡赏花漫步</h3>
+            <p>从院门口沿坡上行，是桃花源最老的一片桃林。赵婶会指给你看哪一棵开得最盛，哪一棵是留着结果的。赏花不收门票，走累了回院里喝一杯桃花茶。</p>
+            <div class="card-meta"><span>约 60 分钟</span><span>住客免费</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="农事">
+          <img src="https://images.unsplash.com/photo-1464965911861-746a04b4bca6?auto=format&fit=crop&w=800&q=80" alt="游客在桃花源果园里采摘新鲜脆桃" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">农事 · 6—9 月</span>
+            <h3>果园现摘现尝</h3>
+            <p>脆桃、黄桃、蓝莓和李子轮流成熟。提一只竹篮进园，赵婶教你用手掌轻轻一托，熟透的果子自己就落下来。摘多少称多少，厨房还能替你做成冰镇桃汤。</p>
+            <div class="card-meta"><span>约 90 分钟</span><span>按斤计价</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="食趣">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=800&q=80" alt="桃花源土灶厨房里制作的柴火乡野饭菜" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">食趣 · 全年</span>
+            <h3>柴火灶乡野饭</h3>
+            <p>中午的饭桌来自半小时前的地里：现拔的萝卜、刚摘的青菜、灶上慢炖的土鸡汤。赵婶坚持用柴火灶，说火候慢一点，菜的味道才留得住。</p>
+            <div class="card-meta"><span>午/晚餐</span><span>需提前预订</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="亲子">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="孩子在桃花源林间自然课堂观察植物叶片" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">亲子 · 周末</span>
+            <h3>山林自然课堂</h3>
+            <p>识叶、辨虫、做叶脉书签，孩子们拿着小本子在林子里跑一下午。桃花源的自然课堂不设讲台，老师就是山本身，赵婶负责在终点递上凉茶和点心。</p>
+            <div class="card-meta"><span>约 2 小时</span><span>6 人成行</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="食趣">
+          <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=800&q=80" alt="桃花源手作坊里熬制桃脯与桃花酱的玻璃罐" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">食趣 · 5—10 月</span>
+            <h3>桃脯与桃花酱手作</h3>
+            <p>跟着赵婶把当季的桃去核、糖渍、慢火收汁，装进玻璃罐带走。配方写在旧本子上，甜度全凭各家口味，做坏一锅也没关系，山里最不缺重来的时间。</p>
+            <div class="card-meta"><span>约 2 小时</span><span>含材料</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="花园">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=800&q=80" alt="桃花源傍晚溪边与山谷的夕照景色" loading="lazy">
+          <div class="card-body">
+            <span class="card-tag">花园 · 全年</span>
+            <h3>溪边黄昏散步</h3>
+            <p>傍晚沿溪走到竹桥，看山影从绿转青再转暗。桃花源备了手电和薄毯，走远了也不会慌。运气好的话，会遇见萤火虫在溪面低低地飞。</p>
+            <div class="card-meta"><span>约 40 分钟</span><span>住客免费</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">这个类别下暂时没有排期，换一个看看，或者直接问问赵婶。</p>
+    </div>
+  </section>
+
+  <!-- 时令风物 -->
+  <section class="section season" id="season">
+    <div class="wrap">
+      <span class="eyebrow">时令风物</span>
+      <h2>桃花源的一年，跟着节气走</h2>
+      <p class="lead">山里的日历不是按月翻的，是按花、按果、按一场雨翻的。下表是桃花源常年的时令节奏，供你挑一个合心意的季节来。</p>
+      <div class="season-list">
+        <div class="season-item">
+          <div class="num">01 · 春</div>
+          <h3>桃花与春笋</h3>
+          <p>三月开花，四月冒笋。清晨雾还没散，赵婶已经背着筐从竹林回来，午饭桌上就多了一碗油焖笋。</p>
+        </div>
+        <div class="season-item">
+          <div class="num">02 · 夏</div>
+          <h3>脆桃与溪水</h3>
+          <p>六月的脆桃最好吃，咬下去有清脆的声响。午后把西瓜吊进溪水里冰着，傍晚切开，凉得正好。</p>
+        </div>
+        <div class="season-item">
+          <div class="num">03 · 秋</div>
+          <h3>晒场与新米</h3>
+          <p>晒场上竹匾铺开，桃干、豆角、红辣椒排成一片颜色。新米下锅的那天，整个院子都香。</p>
+        </div>
+        <div class="season-item">
+          <div class="num">04 · 冬</div>
+          <h3>围炉与腌菜</h3>
+          <p>山里安静下来，火塘边的闲话变长。赵婶腌的萝卜脆生生的，配一碗热粥，冬天也没那么冷。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 住客声音 -->
+  <section class="section" id="voices">
+    <div class="wrap">
+      <span class="eyebrow">住客声音</span>
+      <h2>来过赵婶的桃花源的人，都带走了什么</h2>
+      <p class="lead">这些是住客离开时留在留言本上的话，我们原样抄下来，也把点赞和收藏留在这里。</p>
+      <div class="voice-grid">
+        <article class="voice">
+          <p class="voice-quote">“孩子第一次知道桃子是长在树上的，回来逢人就说赵婶教他挑果子。院里那只黄狗跟了他一路。”</p>
+          <div class="voice-who"><span class="avatar" aria-hidden="true">周</span><span>周先生 · 来自杭州 · 亲子出行</span></div>
+          <div class="voice-actions">
+            <button class="icon-btn" type="button" data-like="1" data-liked="false">♡ <span class="like-count">128</span></button>
+            <button class="icon-btn" type="button" data-save="1" data-saved="false">☆ 收藏</button>
+            <button class="icon-btn" type="button" data-copy="1">复制链接</button>
+          </div>
+        </article>
+        <article class="voice">
+          <p class="voice-quote">“住两晚，手机基本没怎么打开。早上被鸟叫醒，饭是热的，人是松的。这才叫休息。”</p>
+          <div class="voice-who"><span class="avatar" aria-hidden="true">林</span><span>林女士 · 来自上海 · 独自旅行</span></div>
+          <div class="voice-actions">
+            <button class="icon-btn" type="button" data-like="2" data-liked="false">♡ <span class="like-count">214</span></button>
+            <button class="icon-btn" type="button" data-save="2" data-saved="false">☆ 收藏</button>
+            <button class="icon-btn" type="button" data-copy="2">复制链接</button>
+          </div>
+        </article>
+        <article class="voice">
+          <p class="voice-quote">“柴火灶那锅鸡汤，我们仨喝到见底。赵婶说没什么秘方，就是鸡好、水好、时间够。”</p>
+          <div class="voice-who"><span class="avatar" aria-hidden="true">陈</span><span>陈先生 · 来自南京 · 朋友结伴</span></div>
+          <div class="voice-actions">
+            <button class="icon-btn" type="button" data-like="3" data-liked="false">♡ <span class="like-count">96</span></button>
+            <button class="icon-btn" type="button" data-save="3" data-saved="false">☆ 收藏</button>
+            <button class="icon-btn" type="button" data-copy="3">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" style="background:#fff;">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2>来赵婶的桃花源之前，你可能想知道</h2>
+      <div class="faq" style="margin-top:1.6rem;">
+        <details open>
+          <summary>桃花源适合什么季节来？</summary>
+          <p>三月中下旬到四月初是桃花季，最适合看花；六月到九月果园陆续成熟，适合带孩子采摘；秋天的晒场和冬天围炉各有味道。若只想安静住两天，避开节假日与花期高峰会更从容。</p>
+        </details>
+        <details>
+          <summary>需要提前预约吗？住宿和体验怎么安排？</summary>
+          <p>住宿建议提前三到七天预约，花期与周末建议更早。赏花散步与溪边散步住客免费，不用预约；果园采摘、柴火灶乡野饭、手作课和自然课堂需要提前一天确认人数，方便赵婶准备材料。</p>
+        </details>
+        <details>
+          <summary>从市区怎么到赵婶的桃花源？</summary>
+          <p>自驾走高速到青桃坞出口，再沿乡道约十五分钟即到，院外有停车位。不自驾的客人可先到镇上客运站，提前联系安排接驳，车程约二十分钟。详细路线会在预约确认后发送。</p>
+        </details>
+        <details>
+          <summary>带老人和小孩来方便吗？</summary>
+          <p>院落区地面平整，客房在一层，适合老人走动。桃林坡道有一定坡度，我们会为带小孩的家庭准备轻便步道线路。厨房可为儿童单独做清淡餐食，提前告知口味即可。</p>
+        </details>
+        <details>
+          <summary>桃花源能做到完全不被打扰吗？</summary>
+          <p>我们每天接待的住客有限，院落与桃林之间留有距离，公共区域也分时段安静。但山里难免有鸡鸣、虫声和邻家炊烟，这正是桃花源的一部分。怕吵的客人可预订靠里侧的院落。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系与订阅 -->
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>留个地址，桃花开时赵婶叫你</h2>
+          <p>填一个常用邮箱，我们在花期、果期和农事体验开放时提前通知你。不发广告，只报山里的时令。</p>
+          <p style="font-size:.92rem;color:rgba(255,255,255,.75);margin-bottom:0;">地址：浙江省临安市青桃坞村 18 号 · 电话：0571-8888-6666 · 开放时间：08:00—20:00</p>
+        </div>
+        <form id="subForm" novalidate>
+          <div class="form-row">
+            <label for="email" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">邮箱地址</label>
+            <input id="email" name="email" type="email" placeholder="你的邮箱地址" autocomplete="email" required>
+            <button class="btn btn-primary" type="submit">订阅时令通知</button>
+          </div>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>赵婶的桃花源</h3>
+        <p style="color:rgba(255,255,255,.72);font-size:.9rem;">藏在青桃坞山间的田园民宿与生态农场。赏花、采摘、吃饭、住下，把日子过慢一点。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">关于桃花源</a></li>
+          <li><a href="#experiences">田园体验</a></li>
+          <li><a href="#season">时令风物</a></li>
+          <li><a href="#voices">住客声音</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到访信息</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约到访</a></li>
+          <li><a href="#contact">订阅时令通知</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>浙江省临安市青桃坞村 18 号</li>
+          <li>电话：0571-8888-6666</li>
+          <li>邮箱：hello@zhaoshentaohuayuan.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 赵婶的桃花源 · 乡村田园民宿与生态农场</span>
+      <span>页面内容更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'赵婶的桃花源', text:'藏在山间的田园民宿与生态农场', url:url})
+        .then(function(){ showToast('已打开系统分享'); })
+        .catch(function(){ showToast('分享已取消'); });
+    }else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，去分享给朋友吧');
+      }).catch(function(){
+        showToast('复制失败，可手动复制地址栏链接');
+      });
+    }else{
+      showToast('页面地址：' + url);
+    }
+  });
+
+  /* 体验筛选 */
+  var chips = document.querySelectorAll('.chip[data-filter]');
+  var cards = document.querySelectorAll('#expGrid .card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match){ visible++; }
+      });
+      noResult.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        countEl.textContent = n - 1;
+        btn.style.color = '';
+        showToast('已取消点赞');
+      }else{
+        btn.setAttribute('data-liked','true');
+        countEl.textContent = n + 1;
+        showToast('谢谢你的点赞');
+      }
+    });
+  });
+  document.querySelectorAll('[data-save]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('data-saved') === 'true';
+      if(saved){
+        btn.setAttribute('data-saved','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('data-saved','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏这条住客声音');
+      }
+    });
+  });
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = window.location.origin + window.location.pathname + '#voices';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('该声音的链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址');
+        });
+      }else{
+        showToast('页面地址：' + link);
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email);
+    if(!ok){
+      formMsg.textContent = '请填写正确的邮箱地址，赵婶好把花开的消息寄给你。';
+      formMsg.style.color = '#ffd9cf';
+      return;
+    }
+    formMsg.textContent = '已记下 ' + email + '，桃花开时第一时间通知你。';
+    formMsg.style.color = '#ffe2da';
+    form.reset();
+    showToast('订阅成功，静候山里的时令消息');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
